@@ -1,2 +1,1 @@
-This is file A
-New content
+Hello from A
